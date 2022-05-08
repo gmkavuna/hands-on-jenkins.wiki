@@ -1,9 +1,9 @@
 Theory
 
 Describe the difference between a job/project and a build.
-What is a workspace?
-What is a build trigger and how would you use it in a job?
-What is a parameterized job and when would you use it?
+1. What is a workspace?
+2. What is a build trigger and how would you use it in a job?
+3. What is a parameterized job and when would you use it?
 
 Practice
 
